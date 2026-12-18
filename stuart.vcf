@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Pople;Stuart;;;
+FN:Stuart Pople
+ORG:LogistiCore Technologies Ltd
+TITLE:Founder & Director
+TEL;TYPE=CELL,VOICE,PREF:+447577433804
+TEL;TYPE=WORK,VOICE:+442045114156
+EMAIL;TYPE=INTERNET,WORK:stuart@logisticoreapp.com
+URL;TYPE=WORK:https://logisticoreapp.com
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/stuart-pople-733689105
+ADR;TYPE=WORK:;;Heathrow;;;;United Kingdom
+NOTE:LogistiCore Technologies - freight forwarding software and IT support
+END:VCARD
